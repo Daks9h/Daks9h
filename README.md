@@ -1,5 +1,5 @@
 # 💫 About Me:
-I am currently learning MERN Stack.<br>Fun Fact : I am a passionate and performance-driven individual blending creativity with technology.
+MERN Stack Developer.<br>Fun Fact : I am a passionate and performance-driven individual blending creativity with technology.
 
 
 ## 🌐 Socials:
