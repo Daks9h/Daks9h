@@ -2,7 +2,7 @@
 
 <img src="./banner.svg" alt="Daksh Lalwani - Full Stack Developer" width="100%"/>
 
-<a href="https://github.com/Daks9h"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=C9A24B&center=true&vCenter=true&width=700&lines=Full+Stack+Developer+%7C+MERN+%2B+Python%2FFastAPI;Java+%26+DSA+%7C+RAG+%2B+AI+tooling;6%2B+years+of+theatre.+Now+writing+code+with+stage+presence." alt="Typing SVG"/></a>
+<a href="https://github.com/Daks9h"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=C9A24B&center=true&vCenter=true&width=700&lines=Full+Stack+Developer+%7C+MERN+%2B+Python%2FFastAPI;Java+%26+DSA;6%2B+years+of+theatre.+Now+writing+code+with+stage+presence." alt="Typing SVG"/></a>
 
 <br/><br/>
 
