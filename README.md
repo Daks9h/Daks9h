@@ -34,17 +34,7 @@ B.Tech CS (AIML) student at **LNCT Bhopal**. I build full-stack apps with **MERN
 
 ## Act II | The Cast List
 
-| Role | Where | When |
-|---|---|---|
-| Full Stack Engineer (MERN) | ISA-India | Apr 2026 to Sep 2026 |
-| Web Developer | Wedeption | Apr 2026 to Jun 2026 |
-| Open Source Contributor | Code Social | Nov 2025 to Jan 2026 |
-| Frontend Developer | Edunet Foundation | Sep 2025 to Nov 2025 |
-| Casting Director | LNCT Ensemble (Drama Club) | Sep 2025 to present |
-| Admin Team Member | E-Cell LNCTS | Jun 2026 to present |
-
-**B.Tech CS (AIML)**, LNCT Bhopal, 2024 to 2028, CGPA 8.31/10
-**Certified:** NPTEL Java, Postman API Expert, Mozilla JavaScript, Microsoft/LinkedIn GenAI, Hacktoberfest 2026
+<img src="./castlist.svg" alt="Cast list: experience, education and certifications" width="100%"/>
 
 <img src="./divider.svg" width="100%" alt=""/>
 
