@@ -1,30 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="100%" role="img" aria-label="Terminal: whoami Daksh Lalwani, full stack developer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 236" width="100%" role="img" aria-label="Terminal: Daksh Lalwani, B.Tech CS (AIML) at LNCT Bhopal. Stack MERN, Python/FastAPI, Java and DSA. Projects AI StudyMate (RAG study assistant with Chrome extension) and Homify (role-based rental marketplace with JWT auth). 6+ years of theatre: timing, expression.">
   <defs>
-    <clipPath id="c1"><rect x="30" y="73" width="0" height="30"><animate attributeName="width" dur="18s" repeatCount="indefinite" values="0;0;120;120;0" keyTimes="0;0.03;0.09;0.94;1"/></rect></clipPath>
-    <clipPath id="c2"><rect x="30" y="103" width="0" height="30"><animate attributeName="width" dur="18s" repeatCount="indefinite" values="0;0;430;430;0" keyTimes="0;0.13;0.24;0.94;1"/></rect></clipPath>
-    <clipPath id="c3"><rect x="30" y="143" width="0" height="30"><animate attributeName="width" dur="18s" repeatCount="indefinite" values="0;0;200;200;0" keyTimes="0;0.29;0.36;0.94;1"/></rect></clipPath>
-    <clipPath id="c4"><rect x="30" y="173" width="0" height="30"><animate attributeName="width" dur="18s" repeatCount="indefinite" values="0;0;500;500;0" keyTimes="0;0.40;0.54;0.94;1"/></rect></clipPath>
-    <clipPath id="c5"><rect x="30" y="213" width="0" height="30"><animate attributeName="width" dur="18s" repeatCount="indefinite" values="0;0;230;230;0" keyTimes="0;0.58;0.67;0.94;1"/></rect></clipPath>
-    <clipPath id="c6"><rect x="30" y="243" width="0" height="30"><animate attributeName="width" dur="18s" repeatCount="indefinite" values="0;0;490;490;0" keyTimes="0;0.71;0.86;0.94;1"/></rect></clipPath>
+    <clipPath id="c0"><rect x="30" y="45" width="0" height="24"><animate attributeName="width" dur="16s" repeatCount="indefinite" values="0;0;120;120;0" keyTimes="0;0.04;0.10;0.95;1"/></rect></clipPath>
+    <clipPath id="c1"><rect x="30" y="73" width="0" height="24"><animate attributeName="width" dur="16s" repeatCount="indefinite" values="0;0;330;330;0" keyTimes="0;0.16;0.23;0.95;1"/></rect></clipPath>
+    <clipPath id="c2"><rect x="30" y="97" width="0" height="24"><animate attributeName="width" dur="16s" repeatCount="indefinite" values="0;0;450;450;0" keyTimes="0;0.26;0.35;0.95;1"/></rect></clipPath>
+    <clipPath id="c3"><rect x="30" y="121" width="0" height="24"><animate attributeName="width" dur="16s" repeatCount="indefinite" values="0;0;500;500;0" keyTimes="0;0.38;0.47;0.95;1"/></rect></clipPath>
+    <clipPath id="c4"><rect x="30" y="145" width="0" height="24"><animate attributeName="width" dur="16s" repeatCount="indefinite" values="0;0;800;800;0" keyTimes="0;0.50;0.62;0.95;1"/></rect></clipPath>
+    <clipPath id="c5"><rect x="30" y="169" width="0" height="24"><animate attributeName="width" dur="16s" repeatCount="indefinite" values="0;0;430;430;0" keyTimes="0;0.64;0.72;0.95;1"/></rect></clipPath>
+    <clipPath id="c6"><rect x="30" y="197" width="0" height="24"><animate attributeName="width" dur="16s" repeatCount="indefinite" values="0;0;40;40;0" keyTimes="0;0.76;0.78;0.95;1"/></rect></clipPath>
   </defs>
 
-  <rect x="1" y="1" width="898" height="298" rx="12" fill="#0d1117" stroke="#30363d"/>
+  <rect x="1" y="1" width="898" height="234" rx="12" fill="#0d1117" stroke="#30363d"/>
   <path d="M1 13 a12 12 0 0 1 12 -12 h874 a12 12 0 0 1 12 12 v23 h-898 z" fill="#161b22"/>
   <circle cx="24" cy="18" r="6" fill="#ff5f56"/>
   <circle cx="46" cy="18" r="6" fill="#ffbd2e"/>
   <circle cx="68" cy="18" r="6" fill="#27c93f"/>
   <text x="450" y="23" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="13" fill="#8b949e">daksh@stage: ~</text>
 
-  <g font-family="Consolas, Menlo, 'Courier New', monospace" font-size="18">
-    <g clip-path="url(#c1)"><text x="30" y="95"><tspan fill="#c9a24b">$ </tspan><tspan fill="#c9d1d9">whoami</tspan></text></g>
-    <g clip-path="url(#c2)"><text x="30" y="125"><tspan fill="#7ee787">daksh_lalwani</tspan><tspan fill="#8b949e">  # full stack developer</tspan></text></g>
-    <g clip-path="url(#c3)"><text x="30" y="165"><tspan fill="#c9a24b">$ </tspan><tspan fill="#c9d1d9">cat stack.txt</tspan></text></g>
-    <g clip-path="url(#c4)"><text x="30" y="195" fill="#58a6ff">MERN | FastAPI | RAG pipelines | Java + DSA</text></g>
-    <g clip-path="url(#c5)"><text x="30" y="235"><tspan fill="#c9a24b">$ </tspan><tspan fill="#c9d1d9">./stage --status</tspan></text></g>
-    <g clip-path="url(#c6)"><text x="30" y="265" fill="#f5deb3">&gt; open to internships, collabs &amp; freelance</text></g>
+  <g font-family="Consolas, Menlo, 'Courier New', monospace" font-size="15">
+    <g clip-path="url(#c0)"><text x="30" y="62"><tspan fill="#c9a24b">$ </tspan><tspan fill="#c9d1d9">whoami</tspan></text></g>
+    <g clip-path="url(#c1)"><text x="30" y="90"><tspan x="50" fill="#7ee787">name</tspan><tspan x="170" fill="#f5deb3">daksh_lalwani</tspan></text></g>
+    <g clip-path="url(#c2)"><text x="30" y="114"><tspan x="50" fill="#7ee787">study</tspan><tspan x="170" fill="#c9d1d9">B.Tech CS (AIML)</tspan><tspan fill="#8b949e"> @ </tspan><tspan fill="#58a6ff">LNCT Bhopal</tspan></text></g>
+    <g clip-path="url(#c3)"><text x="30" y="138"><tspan x="50" fill="#7ee787">stack</tspan><tspan x="170" fill="#58a6ff">MERN</tspan><tspan fill="#8b949e"> | </tspan><tspan fill="#58a6ff">Python / FastAPI</tspan><tspan fill="#8b949e"> | </tspan><tspan fill="#58a6ff">Java + DSA</tspan></text></g>
+    <g clip-path="url(#c4)"><text x="30" y="162"><tspan x="50" fill="#7ee787">projects</tspan><tspan x="170" fill="#f5deb3">AI StudyMate</tspan><tspan fill="#c9d1d9"> (RAG + Chrome extension)</tspan><tspan fill="#8b949e"> | </tspan><tspan fill="#f5deb3">Homify</tspan><tspan fill="#c9d1d9"> (role-based rental, JWT)</tspan></text></g>
+    <g clip-path="url(#c5)"><text x="30" y="186"><tspan x="50" fill="#7ee787">theatre</tspan><tspan x="170" fill="#f5deb3">6+ yrs</tspan><tspan fill="#8b949e"> | </tspan><tspan fill="#c9d1d9">timing, expression</tspan></text></g>
+    <g clip-path="url(#c6)"><text x="30" y="214" fill="#c9a24b">$ </text></g>
   </g>
 
-  <rect x="545" y="248" width="10" height="20" fill="#c9a24b">
-    <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+  <rect x="48" y="201" width="9" height="16" fill="#c9a24b" opacity="0">
+    <animate attributeName="opacity" dur="16s" repeatCount="indefinite" calcMode="discrete"
+             values="0;1;0;1;0;1;0;0" keyTimes="0;0.78;0.82;0.86;0.90;0.94;0.95;1"/>
   </rect>
 </svg>

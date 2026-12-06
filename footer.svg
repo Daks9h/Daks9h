@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 140" width="100%">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 90" width="100%" role="img" aria-label="Curtain call. Thanks for stopping by.">
   <defs>
     <linearGradient id="c" x1="0" y1="0" x2="0.06" y2="0" spreadMethod="repeat">
       <stop offset="0" stop-color="#3a0d14"/>
@@ -6,20 +6,19 @@
       <stop offset="1" stop-color="#3a0d14"/>
     </linearGradient>
   </defs>
-  <rect width="1000" height="140" fill="#0d1117"/>
-  <rect width="1000" height="10" fill="#c9a24b" opacity="0.85"/>
-  <!-- curtains rest at the edges and sway slightly -->
+  <rect width="1000" height="90" fill="#0d1117"/>
+  <rect width="1000" height="8" fill="#c9a24b" opacity="0.85"/>
   <g>
-    <rect x="0" y="10" width="170" height="130" fill="url(#c)"/>
+    <rect x="0" y="8" width="150" height="82" fill="url(#c)"/>
     <animateTransform attributeName="transform" type="translate" values="0 0;12 0;0 0" dur="6s" repeatCount="indefinite"/>
   </g>
   <g>
-    <rect x="830" y="10" width="170" height="130" fill="url(#c)"/>
+    <rect x="850" y="8" width="150" height="82" fill="url(#c)"/>
     <animateTransform attributeName="transform" type="translate" values="0 0;-12 0;0 0" dur="6s" repeatCount="indefinite"/>
   </g>
   <g text-anchor="middle">
-    <text x="500" y="72" font-family="Georgia, serif" font-size="30" letter-spacing="6" fill="#f5deb3">CURTAIN CALL</text>
-    <text x="500" y="102" font-family="Consolas, Menlo, monospace" font-size="15" fill="#8b949e">Thanks for stopping by. Let's build something.</text>
+    <text x="500" y="46" font-family="Georgia, serif" font-size="22" letter-spacing="6" fill="#f5deb3">CURTAIN CALL</text>
+    <text x="500" y="70" font-family="Consolas, Menlo, monospace" font-size="13" fill="#8b949e">Thanks for stopping by. Let's build something.</text>
     <animate attributeName="opacity" values="0.75;1;0.75" dur="4s" repeatCount="indefinite"/>
   </g>
 </svg>
