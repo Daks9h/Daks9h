@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 296" width="100%" role="img" aria-label="Terminal: Daksh Lalwani, B.Tech CS (AIML) at LNCT Bhopal. Stack MERN, Python, FastAPI. Projects AI StudyMate and Homify. 6+ years of theatre.">
+  <defs>
+    <clipPath id="c0"><rect x="30" y="45" width="0" height="24"><animate attributeName="width" dur="22s" repeatCount="indefinite" values="0;0;320;320;0" keyTimes="0;0.03;0.08;0.95;1"/></rect></clipPath>
+    <clipPath id="c1"><rect x="30" y="69" width="0" height="24"><animate attributeName="width" dur="22s" repeatCount="indefinite" values="0;0;450;450;0" keyTimes="0;0.115;0.165;0.95;1"/></rect></clipPath>
+    <clipPath id="c2"><rect x="30" y="93" width="0" height="24"><animate attributeName="width" dur="22s" repeatCount="indefinite" values="0;0;230;230;0" keyTimes="0;0.20;0.25;0.95;1"/></rect></clipPath>
+    <clipPath id="c3"><rect x="30" y="117" width="0" height="24"><animate attributeName="width" dur="22s" repeatCount="indefinite" values="0;0;500;500;0" keyTimes="0;0.285;0.335;0.95;1"/></rect></clipPath>
+    <clipPath id="c4"><rect x="30" y="141" width="0" height="24"><animate attributeName="width" dur="22s" repeatCount="indefinite" values="0;0;240;240;0" keyTimes="0;0.37;0.42;0.95;1"/></rect></clipPath>
+    <clipPath id="c5"><rect x="30" y="165" width="0" height="24"><animate attributeName="width" dur="22s" repeatCount="indefinite" values="0;0;560;560;0" keyTimes="0;0.455;0.505;0.95;1"/></rect></clipPath>
+    <clipPath id="c6"><rect x="30" y="189" width="0" height="24"><animate attributeName="width" dur="22s" repeatCount="indefinite" values="0;0;580;580;0" keyTimes="0;0.54;0.59;0.95;1"/></rect></clipPath>
+    <clipPath id="c7"><rect x="30" y="213" width="0" height="24"><animate attributeName="width" dur="22s" repeatCount="indefinite" values="0;0;200;200;0" keyTimes="0;0.625;0.675;0.95;1"/></rect></clipPath>
+    <clipPath id="c8"><rect x="30" y="237" width="0" height="24"><animate attributeName="width" dur="22s" repeatCount="indefinite" values="0;0;780;780;0" keyTimes="0;0.71;0.76;0.95;1"/></rect></clipPath>
+    <clipPath id="c9"><rect x="30" y="261" width="0" height="24"><animate attributeName="width" dur="22s" repeatCount="indefinite" values="0;0;40;40;0" keyTimes="0;0.795;0.82;0.95;1"/></rect></clipPath>
+  </defs>
+
+  <rect x="1" y="1" width="898" height="294" rx="12" fill="#0d1117" stroke="#30363d"/>
+  <path d="M1 13 a12 12 0 0 1 12 -12 h874 a12 12 0 0 1 12 12 v23 h-898 z" fill="#161b22"/>
+  <circle cx="24" cy="18" r="6" fill="#ff5f56"/>
+  <circle cx="46" cy="18" r="6" fill="#ffbd2e"/>
+  <circle cx="68" cy="18" r="6" fill="#27c93f"/>
+  <text x="450" y="23" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="13" fill="#8b949e">daksh@stage: ~</text>
+
+  <g font-family="Consolas, Menlo, 'Courier New', monospace" font-size="15">
+    <g clip-path="url(#c0)"><text x="30" y="62"><tspan fill="#c9a24b">$ </tspan><tspan fill="#c9d1d9">whoami &amp;&amp; cat education.txt</tspan></text></g>
+    <g clip-path="url(#c1)"><text x="30" y="86"><tspan fill="#7ee787">daksh_lalwani</tspan><tspan fill="#8b949e"> | </tspan><tspan fill="#f5deb3">B.Tech CS (AIML)</tspan><tspan fill="#8b949e"> @ </tspan><tspan fill="#58a6ff">LNCT Bhopal</tspan></text></g>
+
+    <g clip-path="url(#c2)"><text x="30" y="110"><tspan fill="#c9a24b">$ </tspan><tspan fill="#c9d1d9">ls stack/ projects/</tspan></text></g>
+    <g clip-path="url(#c3)"><text x="30" y="134" fill="#58a6ff"><tspan>MERN</tspan><tspan dx="16">Python</tspan><tspan dx="16">FastAPI</tspan><tspan dx="16" fill="#8b949e">|</tspan><tspan dx="16" fill="#f5deb3">AI-StudyMate/</tspan><tspan dx="14" fill="#f5deb3">Homify/</tspan></text></g>
+
+    <g clip-path="url(#c4)"><text x="30" y="158"><tspan fill="#c9a24b">$ </tspan><tspan fill="#c9d1d9">cat projects/*/README</tspan></text></g>
+    <g clip-path="url(#c5)"><text x="30" y="182"><tspan fill="#f5deb3">AI StudyMate</tspan><tspan x="170" fill="#8b949e">-&gt;</tspan><tspan x="205" fill="#c9d1d9">RAG study assistant + Chrome extension</tspan></text></g>
+    <g clip-path="url(#c6)"><text x="30" y="206"><tspan fill="#f5deb3">Homify</tspan><tspan x="170" fill="#8b949e">-&gt;</tspan><tspan x="205" fill="#c9d1d9">role-based rental marketplace, JWT auth</tspan></text></g>
+
+    <g clip-path="url(#c7)"><text x="30" y="230"><tspan fill="#c9a24b">$ </tspan><tspan fill="#c9d1d9">cat theatre.log</tspan></text></g>
+    <g clip-path="url(#c8)"><text x="30" y="254"><tspan fill="#7ee787">experience</tspan><tspan fill="#8b949e">: </tspan><tspan fill="#f5deb3">6+ yrs</tspan><tspan fill="#8b949e"> | </tspan><tspan fill="#7ee787">skills</tspan><tspan fill="#8b949e">: </tspan><tspan fill="#f5deb3">timing, expression</tspan><tspan fill="#8b949e"> | </tspan><tspan fill="#7ee787">applied_to</tspan><tspan fill="#8b949e">: </tspan><tspan fill="#f5deb3">every product I ship</tspan></text></g>
+
+    <g clip-path="url(#c9)"><text x="30" y="278" fill="#c9a24b">$ </text></g>
+  </g>
+
+  <rect x="48" y="265" width="9" height="16" fill="#c9a24b" opacity="0">
+    <animate attributeName="opacity" dur="22s" repeatCount="indefinite" calcMode="discrete"
+             values="0;1;0;1;0;1;0;0" keyTimes="0;0.82;0.85;0.88;0.91;0.94;0.95;1"/>
+  </rect>
+</svg>
