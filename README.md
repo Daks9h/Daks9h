@@ -4,7 +4,7 @@
 
 <a href="https://github.com/Daks9h"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=C9A24B&center=true&vCenter=true&width=700&lines=Full+Stack+Developer+%7C+MERN+%2B+Python%2FFastAPI;Java+%26+DSA;6%2B+years+of+theatre.+Now+writing+code+with+stage+presence." alt="Typing SVG"/></a>
 
-<br/><br/>
+
 
 <a href="https://www.dakshlalwani.xyz/"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=googlechrome&logoColor=C9A24B" alt="Portfolio"/></a>
 <a href="https://www.linkedin.com/in/dakshlalwani-374212308"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=58a6ff" alt="LinkedIn"/></a>
