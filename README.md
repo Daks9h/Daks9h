@@ -10,10 +10,6 @@
 <a href="https://www.linkedin.com/in/dakshlalwani-374212308"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=58a6ff" alt="LinkedIn"/></a>
 <a href="mailto:dakshlalwani89@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=C9A24B" alt="Email"/></a>
 
-<br/><br/>
-
-<img src="./status.svg" alt="Open to internships, collaborations and freelance" width="100%"/>
-
 </div>
 
 <img src="./divider.svg" width="100%" alt=""/>
